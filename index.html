@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية | All Home Services</title>
+    <link rel="shortcut icon" href="les photos\0f797d83-4e72-49ff-8e2e-e35d396679b8.png" type="image/x-icon">
+
+    <meta name="description" content="خدمات تركيب وتصليح السباكة والكهرباء والواي فاي والستالايت في تطوان.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700;900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --brand: #facc15;
+        }
+        body {
+            font-family: 'Noto Kufi Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0B1220;
+            color: #F9FAFB;
+        }
+        .chip {
+            background-color: var(--brand);
+            color: #111827;
+        }
+        .btn {
+            background-image: linear-gradient(135deg, var(--brand), #ffe066);
+            color: #111827;
+        }
+        .btn-outline {
+            background-color: transparent;
+            color: #F9FAFB;
+            border-color: #334155;
+        }
+        .text-brand {
+            color: var(--brand);
+        }
+        .ring-brand-light {
+            box-shadow: 0 10px 30px rgba(250, 204, 21, 0.16);
+        }
+        .card {
+            background: linear-gradient(135deg, #0f172a, #0b1220);
+        }
+        /* Instagram button styling with gradient colors */
+        .instagram-btn {
+            background: #d6249f;
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- HEADER SECTION -->
+    <header class="sticky top-0 z-50 bg-[#0b1220]/[.95] backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- Logo & Brand Name - Replaced the div with a placeholder image for a logo -->
+            <div class="flex items-center gap-2">
+                <!-- LOGO - Now using a public URL for a placeholder logo, as local paths do not work on the web -->
+                <img src="les photos\0f797d83-4e72-49ff-8e2e-e35d396679b8.png" alt="All Home Services Logo" class="w-10 h-10 rounded-full ring-brand-light">
+                <div>
+                    <strong class="text-white">All Home Services</strong>
+                    <div id="tagline" class="text-sm text-gray-400">خدمات تركيب وصيانة: ماء • ويفي • كهرباء • ستالايت</div>
+                </div>
+            </div>
+            <!-- Navigation -->
+            <nav class="flex items-center gap-4 text-sm font-medium">
+                <a href="" id="nav-home" class="hover:text-brand transition-colors duration-200">الرئيسية</a>
+                <a href="services.html" id="nav-services" class="hover:text-brand transition-colors duration-200">خدماتنا</a>
+                <a href="pricing.html" id="nav-pricing" class="hover:text-brand transition-colors duration-200">الأسعار</a>
+                <a href="contact.html" id="nav-contact" class="hover:text-brand transition-colors duration-200">تواصل</a>
+                <button id="lang-btn" class="text-gray-200 border border-gray-700 rounded-full px-3 py-1 text-xs font-semibold hover:bg-gray-800 transition-colors duration-200">FR</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container mx-auto px-4 flex-grow py-12">
+        <!-- Hero Section -->
+        <div class="text-center max-w-4xl mx-auto py-12">
+            <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                الحل الأمثل لجميع <br> خدماتك المنزلية
+            </h1>
+            <p id="hero-subtitle" class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+                نقدم خدمات سباكة، كهرباء، واي فاي، وستالايت في تطوان والمناطق المجاورة.
+                جودة عالية، أسعار مناسبة، وخدمة سريعة.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-12">
+                <a href="services.html" id="hero-btn-services" class="btn rounded-xl font-bold w-full sm:w-auto px-8 py-4 transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                    اكتشف خدماتنا
+                </a>
+                <a href="contact.html" id="hero-btn-contact" class="btn-outline rounded-xl font-bold w-full sm:w-auto px-8 py-4 transition-all duration-300 hover:scale-[1.01] hover:bg-gray-800">
+                    اطلب خدمتك الآن
+                </a>
+            </div>
+        </div>
+
+        <!-- About Section - Replaced image with a more reliable placeholder -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
+            <div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl ring-2 ring-gray-700">
+                <!-- Using a placeholder image with a public URL instead of a local file path -->
+                <img src="les photos\3269423381677531893.jpg" alt="صورة توضيحية لخدمات منزلية" class="w-full h-full object-cover">
+            </div>
+            <div class="text-right">
+                <span id="about-chip" class="chip rounded-full px-4 py-1 text-xs font-bold mb-4 inline-block">عن شركتنا</span>
+                <h2 id="about-title" class="text-3xl font-extrabold mb-4">خبرة وثقة في خدمتك</h2>
+                <p id="about-desc-1" class="text-gray-400 mb-4">
+                    منذ انطلاقتنا، ونحن ملتزمون بتقديم أفضل حلول الصيانة والتركيب للمنازل. فريقنا من الخبراء جاهز دائمًا لتقديم خدمة سريعة وفعالة وموثوقة.
+                </p>
+                <p id="about-desc-2" class="text-gray-400">
+                    سواء كانت مشكلة صغيرة في الكهرباء أو تركيبًا معقدًا لشبكة الإنترنت، نحن هنا لنجعل حياتك أسهل وأكثر راحة.
+                </p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="text-center mb-16">
+            <span id="services-chip" class="chip rounded-full px-4 py-1 text-xs font-bold mb-4 inline-block">خدماتنا الرئيسية</span>
+            <h2 id="services-title" class="text-3xl font-extrabold mb-8">ماذا نقدم؟</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card p-6 rounded-2xl border border-gray-800 text-center transition-transform hover:scale-[1.02] duration-300">
+                    <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 6.088v3.666a2.25 2.25 0 01-2.25 2.25h-1.875a.75.75 0 00-.75.75v3.375a.75.75 0 01-.75.75h-2.25a.75.75 0 01-.75-.75V8.25a6 6 0 016-6h.625c1.336 0 2.656.44 3.737 1.258a1.5 1.5 0 011.536 2.05L14.25 6.088z" /></svg>
+                    </div>
+                    <h3 id="service-title-1" class="text-xl font-bold mb-2">السباكة</h3>
+                    <p id="service-desc-1" class="text-gray-400 text-sm">تركيب وتصليح الأنابيب، السخانات، والمراحيض.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="card p-6 rounded-2xl border border-gray-800 text-center transition-transform hover:scale-[1.02] duration-300">
+                    <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+                    </div>
+                    <h3 id="service-title-2" class="text-xl font-bold mb-2">الكهرباء</h3>
+                    <p id="service-desc-2" class="text-gray-400 text-sm">حل جميع المشاكل الكهربائية وتركيب الإضاءة.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="card p-6 rounded-2xl border border-gray-800 text-center transition-transform hover:scale-[1.02] duration-300">
+                    <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M10.966 11.756a2.25 2.25 0 013.064 0M12 18V8.25" /><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 3.75H18A2.25 2.25 0 0120.25 6v12A2.25 2.25 0 0118 20.25h-2.25M15.75 3.75V1.5a.75.75 0 00-1.5 0v2.25m-10.5 0V1.5a.75.75 0 011.5 0v2.25M6.75 3.75H6a2.25 2.25 0 00-2.25 2.25v12A2.25 2.25 0 006 20.25h2.25" /></svg>
+                    </div>
+                    <h3 id="service-title-3" class="text-xl font-bold mb-2">الويفي والشبكات</h3>
+                    <p id="service-desc-3" class="text-gray-400 text-sm">تأسيس شبكات منزلية وتحسين الإشارة.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="card p-6 rounded-2xl border border-gray-800 text-center transition-transform hover:scale-[1.02] duration-300">
+                    <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M6.633 10.5c.89-1.029 2.24-1.42 3.693-1.424 1.452-.004 2.802.387 3.693 1.424M14.25 10.5c.89-.982 2.24-1.373 3.693-1.376 1.452-.003 2.802.388 3.693 1.376M16.5 18L14.25 15.75m4.318-3.318L19.5 14.25m-2.25-4.5h-.008v.008h.008v-.008zm2.25 2.25h-.008v.008h.008v-.008zm-5.835 5.625l-1.049-.063m8.413-1.517l-1.049-.063M6.75 2.25l-1.5 1.5M21 21l-1.5-1.5M3 13.5a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 13.5m-18 0H3m18 0h3" /></svg>
+                    </div>
+                    <h3 id="service-title-4" class="text-xl font-bold mb-2">الستالايت</h3>
+                    <p id="service-desc-4" class="text-gray-400 text-sm">تركيب وتوجيه أطباق الاستقبال وإعداد القنوات.</p>
+                </div>
+            </div>
+            <a href="services.html" id="all-services-btn" class="mt-8 inline-block btn-outline rounded-xl font-bold px-8 py-4 transition-all duration-300 hover:scale-[1.01] hover:bg-gray-800">
+                شاهد كل خدماتنا
+            </a>
+        </section>
+
+        <!-- Call to Action Section with Working Hours -->
+        <section class="card p-8 rounded-2xl border border-gray-800 text-center mb-16 max-w-2xl mx-auto">
+            <h2 id="cta-title" class="text-3xl font-bold mb-4">جاهز للبدء؟</h2>
+            <p id="cta-desc" class="text-gray-400 mb-6">
+                فريقنا متاح لمساعدتك في أي وقت خلال ساعات العمل. تواصل معنا الآن للحصول على استشارة مجانية أو طلب الخدمة.
+            </p>
+            <!-- Working Hours Status -->
+            <div id="working-hours-status" class="flex items-center justify-center gap-2 mb-2 font-bold text-xl">
+                <!-- Status will be injected here by JS -->
+            </div>
+            <p id="working-hours-schedule" class="text-gray-400 text-sm mb-6">
+                <!-- Schedule will be injected here by JS -->
+            </p>
+            <a href="contact.html" id="cta-btn" class="btn rounded-xl font-bold px-8 py-4 transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                تواصل معنا
+            </a>
+        </section>
+        
+    </main>
+    
+    <!-- FOOTER SECTION -->
+    <footer class="container mx-auto px-4 py-6 text-sm text-gray-400 mt-auto border-t border-gray-800">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-2">
+            <div>&copy; <span id="year"></span> All Home Services — <span id="rights">جميع الحقوق محفوظة</span></div>
+            <div class="text-gray-500" id="mgr">مدير الحساب: @all_home_services</div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a id="wa-fab" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed bottom-4 left-4 z-50 w-14 h-14 rounded-full bg-[#25D366] grid place-items-center shadow-lg transition-transform duration-300 hover:scale-110">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="#111827" aria-hidden="true"><path d="M19.11 17.16c-.26-.13-1.54-.76-1.79-.85-.24-.09-.41-.13-.58.13s-.67.85-.82 1.02-.28.19-.51.06a8.3 8.3 0 0 1-2.07-1.27 7.83 7.83 0 0 1-1.45-1.8c-.15-.26 0-.41.11-.54s.26-.31.39-.47.17-.26.26-.43.04-.33-.02-.47-.6-1.46-.82-1.99-.43-.45-.58-.46-.33-.01-.5-.01a.96.96 0 0 0-.7.33 2.91 2.91 0 0 0-.9 2.16 5.06 5.06 0 0 0 1.05 2.7 11.54 11.54 0 0 0 4.36 3.76c.61.26 1.09.42 1.46.54a3.5 3.5 0 0 0 1.62.1c.5-.08 1.54-.63 1.77-1.24s.23-1.13.17-1.28-.23-.2-.49-.33z"/></svg>
+    </a>
+
+    <!-- NEW FLOATING INSTAGRAM BUTTON -->
+    <a id="ig-fab" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="fixed bottom-4 right-4 z-50 w-14 h-14 rounded-full instagram-btn grid place-items-center shadow-lg transition-transform duration-300 hover:scale-110">
+        <!-- Instagram SVG Icon -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram text-white"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+    </a>
+
+    <!-- JAVASCRIPT FOR FUNCTIONALITY AND LANGUAGE SWITCHING -->
+    <script>
+        // ======= Core Settings =======
+        // تحديث رقم واتساب إلى الرقم الجديد
+        const WHATSAPP_NUMBER = "212770125217";
+        
+        // تحديث رابط انستغرام
+        const INSTAGRAM_LINK = "https://www.instagram.com/all_home_services_1/";
+        // -----------------------------------------------------------------
+
+        // Set the current year for the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Set WhatsApp link for the floating button using the defined constant
+        document.getElementById('wa-fab').href = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+        // Set Instagram link for the new button
+        document.getElementById('ig-fab').href = INSTAGRAM_LINK;
+
+        // ======= Working Hours Logic =======
+        function checkWorkingHours() {
+            const now = new Date();
+            const hour = now.getHours();
+            const statusDiv = document.getElementById('working-hours-status');
+            const scheduleDiv = document.getElementById('working-hours-schedule');
+            
+            // Check if the current time is between 8 AM (8) and 10 PM (22)
+            const isOpen = hour >= 8 && hour < 22;
+
+            if (isOpen) {
+                // Display "Open" status with green dot
+                statusDiv.innerHTML = `<span class="h-3 w-3 bg-green-500 rounded-full animate-pulse"></span> <span id="status-open">مفتوح الآن</span>`;
+                scheduleDiv.textContent = 'نحن في خدمتك من الساعة 8:00 صباحًا حتى 10:00 مساءً';
+            } else {
+                // Display "Closed" status with red dot
+                statusDiv.innerHTML = `<span class="h-3 w-3 bg-red-500 rounded-full"></span> <span id="status-closed">مغلق حاليًا</span>`;
+                scheduleDiv.textContent = 'ساعات العمل: من 8:00 صباحًا إلى 10:00 مساءً';
+            }
+        }
+
+        // Call the function on page load to set the initial status
+        checkWorkingHours();
+
+        // Optional: Update the status every minute for live changes
+        setInterval(checkWorkingHours, 60000);
+
+        // Language translation data
+        const translations = {
+            ar: {
+                tagline: "خدمات تركيب وصيانة: ماء • ويفي • كهرباء • ستالايت",
+                "nav-home": "الرئيسية",
+                "nav-services": "خدماتنا",
+                "nav-pricing": "الأسعار",
+                "nav-contact": "تواصل",
+                "lang-btn": "FR",
+                "hero-title": "الحل الأمثل لجميع  خدماتك المنزلية",
+                "hero-subtitle": "نقدم خدمات سباكة، كهرباء، واي فاي، وستالايت في تطوان والمناطق المجاورة. جودة عالية، أسعار مناسبة، وخدمة سريعة.",
+                "hero-btn-services": "اكتشف خدماتنا",
+                "hero-btn-contact": "اطلب خدمتك الآن",
+                "about-chip": "عن شركتنا",
+                "about-title": "خبرة وثقة في خدمتك",
+                "about-desc-1": "منذ انطلاقتنا، ونحن ملتزمون بتقديم أفضل حلول الصيانة والتركيب للمنازل. فريقنا من الخبراء جاهز دائمًا لتقديم خدمة سريعة وفعالة وموثوقة.",
+                "about-desc-2": "سواء كانت مشكلة صغيرة في الكهرباء أو تركيبًا معقدًا لشبكة الإنترنت، نحن هنا لنجعل حياتك أسهل وأكثر راحة.",
+                "services-chip": "خدماتنا الرئيسية",
+                "services-title": "ماذا نقدم؟",
+                "service-title-1": "السباكة",
+                "service-desc-1": "تركيب وتصليح الأنابيب، السخانات، والمراحيض.",
+                "service-title-2": "الكهرباء",
+                "service-desc-2": "حل جميع المشاكل الكهربائية وتركيب الإضاءة.",
+                "service-title-3": "الويفي والشبكات",
+                "service-desc-3": "تأسيس شبكات منزلية وتحسين الإشارة.",
+                "service-title-4": "الستالايت",
+                "service-desc-4": "تركيب وتوجيه أطباق الاستقبال وإعداد القنوات.",
+                "all-services-btn": "شاهد كل خدماتنا",
+                "cta-title": "جاهز للبدء؟",
+                "cta-desc": "فريقنا متاح لمساعدتك في أي وقت خلال ساعات العمل. تواصل معنا الآن للحصول على استشارة مجانية أو طلب الخدمة.",
+                "cta-btn": "تواصل معنا",
+                "status-open": "مفتوح الآن",
+                "status-closed": "مغلق حاليًا",
+                "rights": "جميع الحقوق محفوظة",
+                "mgr": "مدير الحساب: @ahmedkasmi"
+            },
+            fr: {
+                tagline: "Services d’installation et de maintenance : Eau • Wi-Fi • Électricité • Satellite",
+                "nav-home": "Accueil",
+                "nav-services": "Services",
+                "nav-pricing": "Tarifs",
+                "nav-contact": "Contact",
+                "lang-btn": "AR",
+                "hero-title": "Votre solution idéale pour  tous les services à domicile",
+                "hero-subtitle": "Nous proposons des services de plomberie, d'électricité, de Wi-Fi et de satellite à Tétouan et ses environs. Haute qualité, prix abordables et service rapide.",
+                "hero-btn-services": "Découvrez nos services",
+                "hero-btn-contact": "Demandez votre service maintenant",
+                "about-chip": "À propos de nous",
+                "about-title": "Expertise et confiance à votre service",
+                "about-desc-1": "Depuis notre lancement, nous nous engageons à fournir les meilleures solutions de maintenance et d'installation à domicile. Notre équipe d'experts est toujours prête à offrir un service rapide, efficace et fiable.",
+                "about-desc-2": "Que ce soit un petit problème électrique ou une installation complexe d'un réseau Internet, nous sommes là pour vous faciliter la vie et vous apporter plus de confort.",
+                "services-chip": "Nos services principaux",
+                "services-title": "Que proposons-nous ?",
+                "service-title-1": "Plomberie",
+                "service-desc-1": "Installation et réparation de tuyaux, chauffe-eau et toilettes.",
+                "service-title-2": "Électricité",
+                "service-desc-2": "Résolution de tous les problèmes électriques et installation d'éclairage.",
+                "service-title-3": "Wi-Fi et réseaux",
+                "service-desc-3": "Configuration de réseaux domestiques et amélioration du signal.",
+                "service-title-4": "Satellite",
+                "service-desc-4": "Installation et orientation d'antennes paraboliques et configuration de chaînes.",
+                "all-services-btn": "Voir tous nos services",
+                "cta-title": "Prêt à commencer ?",
+                "cta-desc": "Notre équipe est disponible pour vous aider à tout moment pendant les heures de travail. Contactez-nous dès maintenant pour une consultation gratuite ou pour demander un service.",
+                "cta-btn": "Contactez-nous",
+                "status-open": "Ouvert maintenant",
+                "status-closed": "Fermé actuellement",
+                "rights": "Tous droits réservés",
+                "mgr": "Gestion: @ahmedkasmi"
+            }
+        };
+
+        let currentLang = "ar";
+        const langButton = document.getElementById('lang-btn');
+        const elementsToTranslate = document.querySelectorAll('[id]');
+
+        function updateContent(lang) {
+            document.documentElement.lang = lang;
+            document.documentElement.dir = (lang === "ar") ? "rtl" : "ltr";
+            
+            // Handle specific innerHTML translations for hero title
+            document.getElementById('hero-title').innerHTML = translations[lang]['hero-title'];
+
+            elementsToTranslate.forEach(el => {
+                const id = el.id;
+                if (translations[lang][id] !== undefined) {
+                    el.textContent = translations[lang][id];
+                }
+            });
+
+            // Update the working hours message after a language switch
+            checkWorkingHours();
+        }
+
+        langButton.addEventListener('click', () => {
+            currentLang = (currentLang === "ar") ? "fr" : "ar";
+            updateContent(currentLang);
+        });
+
+        // Initial content load
+        document.addEventListener('DOMContentLoaded', () => {
+            updateContent(currentLang);
+        });
+    </script>
+</body>
+</html>

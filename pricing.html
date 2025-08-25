@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسعار | All Home Services</title>
+    <link rel="shortcut icon" href="les photos\0f797d83-4e72-49ff-8e2e-e35d396679b8.png" type="image/x-icon">
+
+    <meta name="description" content="تعرف على أسعار خدماتنا في السباكة، الكهرباء، الواي فاي، والستالايت. أسعار شفافة ومناسبة في تطوان.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700;900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --brand: #facc15;
+        }
+        body {
+            font-family: 'Noto Kufi Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0B1220;
+            color: #F9FAFB;
+        }
+        .chip {
+            background-color: var(--brand);
+            color: #111827;
+        }
+        .btn {
+            background-image: linear-gradient(135deg, var(--brand), #ffe066);
+            color: #111827;
+        }
+        .btn-outline {
+            background-color: transparent;
+            color: #F9FAFB;
+            border-color: #334155;
+        }
+        .text-brand {
+            color: var(--brand);
+        }
+        .ring-brand-light {
+            box-shadow: 0 10px 30px rgba(250, 204, 21, 0.16);
+        }
+        .card {
+            background: linear-gradient(135deg, #0f172a, #0b1220);
+        }
+        #priceEstimate, #loading-indicator {
+            min-height: 48px; /* Maintain height to prevent layout shift */
+        }
+        /* Custom gradient for Instagram button */
+        .instagram-gradient {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #ffc642 45%, #fc8a67 60%, #fd4a6a 90%);
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- HEADER SECTION - Reused for consistency -->
+    <header class="sticky top-0 z-50 bg-[#0b1220]/[.95] backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- Logo & Brand Name - Using a placeholder for the logo URL -->
+            <div class="flex items-center gap-2">
+                <!-- LOGO - Replaced local path with a public placeholder URL -->
+                <img src="les photos\0f797d83-4e72-49ff-8e2e-e35d396679b8.png" alt="All Home Services Logo" class="w-10 h-10 rounded-full ring-brand-light">
+                <div>
+                    <strong class="text-white">All Home Services</strong>
+                    <div id="tagline" class="text-sm text-gray-400">خدمات تركيب وصيانة: ماء • ويفي • كهرباء • ستالايت</div>
+                </div>
+            </div>
+            <!-- Navigation & Language Switch -->
+            <nav class="flex items-center gap-4 text-sm font-medium">
+                <a href="index.html" id="nav-home" class="hover:text-brand transition-colors duration-200">الرئيسية</a>
+                <a href="services.html" id="nav-services" class="hover:text-brand transition-colors duration-200">خدماتنا</a>
+                <a href="#" id="nav-pricing" class="hover:text-brand transition-colors duration-200">الأسعار</a>
+                <a href="contact.html" id="nav-contact" class="hover:text-brand transition-colors duration-200">تواصل</a>
+                <button id="lang-btn" class="text-gray-200 border border-gray-700 rounded-full px-3 py-1 text-xs font-semibold hover:bg-gray-800 transition-colors duration-200">FR</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container mx-auto px-4 flex-grow py-12">
+        
+        <h1 id="page-title" class="text-4xl font-extrabold text-center mb-4">أسعارنا</h1>
+        <p id="page-subtitle" class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+            نقدم أسعاراً تنافسية وشفافة. إليك تقديرات أولية لخدماتنا الأساسية.
+        </p>
+
+        <!-- Pricing Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+            <!-- Pricing Card 1: Plumbing -->
+            <div class="card p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 6.088v3.666a2.25 2.25 0 01-2.25 2.25h-1.875a.75.75 0 00-.75.75v3.375a.75.75 0 01-.75.75h-2.25a.75.75 0 01-.75-.75V8.25a6 6 0 016-6h.625c1.336 0 2.656.44 3.737 1.258a1.5 1.5 0 011.536 2.05L14.25 6.088z" /></svg>
+                </div>
+                <h3 id="card-title-1" class="text-xl font-bold mb-2">سباكة (ماء)</h3>
+                <p id="card-desc-1" class="text-gray-400 text-sm mb-4 flex-grow">
+                    تركيب وتصليح جميع أنواع الأنابيب، صنابير المياه، السخانات، والمراحيض.
+                </p>
+                <div class="flex items-baseline mb-4">
+                    <span id="price-1" class="text-4xl font-extrabold text-brand">200</span>
+                    <span id="currency-1" class="text-xl font-bold text-gray-400 mr-1">درهم مغربي</span>
+                </div>
+                <div id="note-1" class="text-xs text-gray-500 mb-4">(سعر يبدأ من...)</div>
+                <a href="contact.html" class="btn rounded-xl font-bold w-full px-5 py-3 text-center transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                    تواصل معنا
+                </a>
+            </div>
+
+            <!-- Pricing Card 2: Electrical -->
+            <div class="card p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+                </div>
+                <h3 id="card-title-2" class="text-xl font-bold mb-2">كهرباء منزلية</h3>
+                <p id="card-desc-2" class="text-gray-400 text-sm mb-4 flex-grow">
+                    تركيب وتصليح الإضاءة، المقابس، لوحات التحكم، والمشاكل الكهربائية العامة.
+                </p>
+                <div class="flex items-baseline mb-4">
+                    <span id="price-2" class="text-4xl font-extrabold text-brand">500</span>
+                    <span id="currency-2" class="text-xl font-bold text-gray-400 mr-1">درهم مغربي</span>
+                </div>
+                <div id="note-2" class="text-xs text-gray-500 mb-4">(سعر يبدأ من 100)</div>
+                <a href="contact.html" class="btn rounded-xl font-bold w-full px-5 py-3 text-center transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                    تواصل معنا
+                </a>
+            </div>
+
+            <!-- Pricing Card 3: WiFi & Networking -->
+            <div class="card p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M10.966 11.756a2.25 2.25 0 013.064 0M12 18V8.25" /><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 3.75H18A2.25 2.25 0 0120.25 6v12A2.25 2.25 0 0118 20.25h-2.25M15.75 3.75V1.5a.75.75 0 00-1.5 0v2.25m-10.5 0V1.5a.75.75 0 011.5 0v2.25M6.75 3.75H6a2.25 2.25 0 00-2.25 2.25v12A2.25 2.25 0 006 20.25h2.25" /></svg>
+                </div>
+                <h3 id="card-title-3" class="text-xl font-bold mb-2">ويفي وشبكات</h3>
+                <p id="card-desc-3" class="text-gray-400 text-sm mb-4 flex-grow">
+                    إعداد الشبكات، تحسين إشارة الواي فاي، وتوصيل الأجهزة بالإنترنت.
+                </p>
+                <div class="flex items-baseline mb-4">
+                    <span id="price-3" class="text-4xl font-extrabold text-brand">400</span>
+                    <span id="currency-3" class="text-xl font-bold text-gray-400 mr-1">درهم مغربي</span>
+                </div>
+                <div id="note-3" class="text-xs text-gray-500 mb-4">(سعر يبدأ من 200)</div>
+                <a href="contact.html" class="btn rounded-xl font-bold w-full px-5 py-3 text-center transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                    تواصل معنا
+                </a>
+            </div>
+
+            <!-- Pricing Card 4: Satellite -->
+            <div class="card p-6 rounded-2xl border border-gray-800 flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-4 rounded-full bg-brand grid place-items-center flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-7 h-7 text-gray-900"><path stroke-linecap="round" stroke-linejoin="round" d="M6.633 10.5c.89-1.029 2.24-1.42 3.693-1.424 1.452-.004 2.802.387 3.693 1.424M14.25 10.5c.89-.982 2.24-1.373 3.693-1.376 1.452-.003 2.802.388 3.693 1.376M16.5 18L14.25 15.75m4.318-3.318L19.5 14.25m-2.25-4.5h-.008v.008h.008v-.008zm2.25 2.25h-.008v.008h.008v-.008zm-5.835 5.625l-1.049-.063m8.413-1.517l-1.049-.063M6.75 2.25l-1.5 1.5M21 21l-1.5-1.5M3 13.5a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 13.5m-18 0H3m18 0h3" /></svg>
+                </div>
+                <h3 id="card-title-4" class="text-xl font-bold mb-2">ستالايت (Astra/Nilesat)</h3>
+                <p id="card-desc-4" class="text-gray-400 text-sm mb-4 flex-grow">
+                    تركيب وتوجيه أطباق الاستقبال، تصليح الإشارات، وإعداد القنوات.
+                </p>
+                <div class="flex items-baseline mb-4">
+                    <span id="price-4" class="text-4xl font-extrabold text-brand">300</span>
+                    <span id="currency-4" class="text-xl font-bold text-gray-400 mr-1">درهم مغربي</span>
+                </div>
+                <div id="note-4" class="text-xs text-gray-500 mb-4">(سعر يبدأ من 150)</div>
+                <a href="contact.html" class="btn rounded-xl font-bold w-full px-5 py-3 text-center transition-all duration-300 hover:scale-[1.01] hover:ring-2 hover:ring-brand">
+                    تواصل معنا
+                </a>
+            </div>
+            
+        </div>
+        
+        <!-- Interactive Price Estimation Form -->
+        <div class="card p-8 rounded-2xl border border-gray-800 max-w-2xl mx-auto">
+            <h2 id="estimation-title" class="text-2xl font-bold mb-4 text-center">تقدير سريع للسعر</h2>
+            <p id="estimation-subtitle" class="text-gray-400 text-center mb-6">
+                احصل على تقدير تقريبي لتكلفة خدمتك بناءً على الوصف.
+            </p>
+            <form id="estimate-form" class="grid gap-4">
+                <select id="service-estimate" required class="w-full bg-[#0b1220] text-gray-200 border border-gray-800 rounded-xl px-4 py-3 focus:outline-none focus:ring-1 focus:ring-brand">
+                    <option value="" selected disabled>اختر الخدمة</option>
+                    <option>سباكة (ماء)</option>
+                    <option>ويفي وشبكات</option>
+                    <option>كهرباء منزلية</option>
+                    <option>ستالايت (Astra/Nilesat/TNT)</option>
+                </select>
+                <textarea id="description-estimate" rows="4" placeholder="وصف الخدمة المطلوبة (مثال: تركيب سخان ماء جديد، تصليح مقبس كهرباء، ...)" required class="w-full bg-[#0b1220] text-gray-200 border border-gray-800 rounded-xl px-4 py-3 focus:outline-none focus:ring-1 focus:ring-brand"></textarea>
+                
+                <button type="button" id="estimate-btn" class="btn-outline rounded-xl font-bold px-5 py-3 text-center transition-all duration-300 hover:scale-[1.01] hover:bg-gray-800">
+                    احصل على التقدير ✨
+                </button>
+                <!-- Loading indicator for API call -->
+                <div id="loading-indicator" class="text-center text-gray-500 hidden">
+                    جاري التقدير...
+                </div>
+                <!-- Display price estimate -->
+                <div id="priceEstimate" class="bg-gray-900 rounded-xl p-4 text-center text-brand font-bold text-lg hidden">
+                    <!-- Estimate will be injected here -->
+                </div>
+            </form>
+        </div>
+        
+    </main>
+    
+    <!-- FOOTER SECTION - Reused for consistency -->
+    <footer class="container mx-auto px-4 py-6 text-sm text-gray-400 mt-auto border-t border-gray-800">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-2">
+            <div>&copy; <span id="year"></span> All Home Services — <span id="rights">جميع الحقوق محفوظة</span></div>
+            <div class="text-gray-500" id="mgr">مدير الحساب: @ahmedkasmi</div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS - Updated to include Instagram -->
+    <!-- WhatsApp FAB - Now on the left -->
+    <a id="wa-fab" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed bottom-4 left-4 z-50 w-14 h-14 rounded-full bg-[#25D366] grid place-items-center shadow-lg transition-transform duration-300 hover:scale-110">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="#111827" aria-hidden="true"><path d="M19.11 17.16c-.26-.13-1.54-.76-1.79-.85-.24-.09-.41-.13-.58.13s-.67.85-.82 1.02-.28.19-.51.06a8.3 8.3 0 0 1-2.07-1.27 7.83 7.83 0 0 1-1.45-1.8c-.15-.26 0-.41.11-.54s.26-.31.39-.47.17-.26.26-.43.04-.33-.02-.47-.6-1.46-.82-1.99-.43-.45-.58-.46-.33-.01-.5-.01a.96.96 0 0 0-.7.33 2.91 2.91 0 0 0-.9 2.16 5.06 5.06 0 0 0 1.05 2.7 11.54 11.54 0 0 0 4.36 3.76c.61.26 1.09.42 1.46.54a3.5 3.5 0 0 0 1.62.1c.5-.08 1.54-.63 1.77-1.24s.23-1.13.17-1.28-.23-.2-.49-.33z"/></svg>
+    </a>
+
+    <!-- Instagram FAB - New button on the right -->
+    <a id="ig-fab" href="https://www.instagram.com/ahmedkasmi" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="fixed bottom-4 right-4 z-50 w-14 h-14 rounded-full instagram-gradient grid place-items-center shadow-lg transition-transform duration-300 hover:scale-110">
+        <svg fill="#fff" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="w-7 h-7"><path d="M24 6c-4.99 0-9.876.516-14.5 1.544C4.69 8.243 2.5 11.234 2.5 15.35c0 4.296 2.373 7.575 6.545 10.384 4.093 2.75 9.074 4.195 14.955 4.195s10.862-1.445 14.955-4.195C43.127 22.925 45.5 19.646 45.5 15.35c0-4.116-2.19-7.107-6.99-8.706C33.876 6.516 29 6 24 6zM24 8.5c4.717 0 9.297.487 13.593 1.41C40.64 10.51 43 13.567 43 15.35c0 3.237-2.072 6.046-5.83 8.567-3.666 2.47-8.544 3.762-13.67 3.762s-10.004-1.292-13.67-3.762C7.072 21.396 5 18.587 5 15.35c0-1.783 2.36-4.84 5.407-5.44C14.703 8.987 19.283 8.5 24 8.5zM36.326 12.3c.717 0 1.25.534 1.25 1.25s-.533 1.25-1.25 1.25-1.25-.534-1.25-1.25.533-1.25 1.25-1.25zm-24.652 0c.717 0 1.25.534 1.25 1.25s-.533 1.25-1.25 1.25-1.25-.534-1.25-1.25.533-1.25 1.25-1.25zM24 16c-3.313 0-6 2.687-6 6s2.687 6 6 6 6-2.687 6-6-2.687-6-6-6zm0 2.5c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5 1.567-3.5 3.5-3.5z"/></svg>
+    </a>
+
+    <!-- JAVASCRIPT FOR FUNCTIONALITY AND LANGUAGE SWITCHING -->
+    <script>
+        // ======= Core Settings =======
+        const WHATSAPP_NUMBER = "2127701217"; // Change to your WhatsApp number
+        const INSTAGRAM_USERNAME = "ahmedkasmi"; // Change to your Instagram username
+        
+        // Define a base price for each service
+        const basePrices = {
+            "سباكة (ماء)": 200, // Price in MAD
+            "ويفي وشبكات": 150,
+            "كهرباء منزلية": 250,
+            "ستالايت (Astra/Nilesat/TNT)": 180
+        };
+
+        // Set the current year for the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Set WhatsApp link for the floating button
+        const waBase = `https://wa.me/${WHATSAPP_NUMBER}`;
+        document.getElementById('wa-fab').href = waBase;
+
+        // Set Instagram link for the floating button
+        const igBase = `https://www.instagram.com/${INSTAGRAM_USERNAME}`;
+        document.getElementById('ig-fab').href = igBase;
+
+        // Gemini API integration for price estimation
+        document.getElementById('estimate-btn').addEventListener('click', async function() {
+            const service = document.getElementById('service-estimate').value;
+            const message = document.getElementById('description-estimate').value.trim();
+            const priceEstimateDiv = document.getElementById('priceEstimate');
+            const loadingIndicator = document.getElementById('loading-indicator');
+
+            // Reset UI
+            priceEstimateDiv.textContent = '';
+            priceEstimateDiv.classList.add('hidden');
+            
+            if (!service || !message) {
+                // Display error message
+                priceEstimateDiv.textContent = 'الرجاء اختيار الخدمة وكتابة الوصف أولاً.';
+                priceEstimateDiv.classList.remove('hidden');
+                return;
+            }
+
+            loadingIndicator.classList.remove('hidden');
+
+            const basePrice = basePrices[service];
+            const prompt = `Based on the service "${service}" and the description "${message}", and considering a base price of ${basePrice} Moroccan Dirhams (MAD), please provide a final estimated price range and explain the factors that might affect the final cost, such as the complexity and the necessary parts. Respond only in Arabic. The final cost must be a numerical value in MAD, for example: "السعر المتوقع: 250 - 300 درهم مغربي".`;
+            
+            const chatHistory = [{ role: "user", parts: [{ text: prompt }] }];
+            const payload = { contents: chatHistory };
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            let retries = 0;
+            const maxRetries = 3;
+            let response;
+
+            while (retries < maxRetries) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    
+                    if (response.ok) {
+                        break; // Success!
+                    } else if (response.status === 429) {
+                        // Too many requests, retry with exponential backoff
+                        const delay = Math.pow(2, retries) * 1000;
+                        await new Promise(res => setTimeout(res, delay));
+                        retries++;
+                    } else {
+                        throw new Error(`API error: ${response.status}`);
+                    }
+                } catch (error) {
+                    console.error("Fetch error:", error);
+                    // No need to retry on network errors, just show a user message.
+                    loadingIndicator.classList.add('hidden');
+                    priceEstimateDiv.textContent = 'لم يتمكن الذكاء الاصطناعي من تقديم تقدير مناسب.';
+                    priceEstimateDiv.classList.remove('hidden');
+                    return;
+                }
+            }
+
+            loadingIndicator.classList.add('hidden');
+
+            if (!response || !response.ok) {
+                priceEstimateDiv.textContent = 'لم يتمكن الذكاء الاصطناعي من تقديم تقدير مناسب.';
+                priceEstimateDiv.classList.remove('hidden');
+                return;
+            }
+
+            const result = await response.json();
+            const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+            if (text) {
+                priceEstimateDiv.textContent = text;
+                priceEstimateDiv.classList.remove('hidden');
+            } else {
+                priceEstimateDiv.textContent = 'لم يتمكن الذكاء الاصطناعي من تقديم تقدير مناسب.';
+                priceEstimateDiv.classList.remove('hidden');
+            }
+        });
+        
+        // Language translation data
+        const translations = {
+            ar: {
+                tagline: "خدمات تركيب وصيانة: ماء • ويفي • كهرباء • ستالايت",
+                "nav-home": "الرئيسية",
+                "nav-services": "خدماتنا",
+                "nav-pricing": "الأسعار",
+                "nav-contact": "تواصل",
+                "lang-btn": "FR",
+                "page-title": "أسعارنا",
+                "page-subtitle": "نقدم أسعاراً تنافسية وشفافة. إليك تقديرات أولية لخدماتنا الأساسية.",
+                "card-title-1": "سباكة (ماء)",
+                "card-desc-1": "تركيب وتصليح جميع أنواع الأنابيب، صنابير المياه، السخانات، والمراحيض.",
+                "currency-1": "درهم مغربي",
+                "note-1": "(سعر يبدأ من 150) ",
+                "card-title-2": "كهرباء منزلية",
+                "card-desc-2": "تركيب وتصليح الإضاءة، المقابس، لوحات التحكم، والمشاكل الكهربائية العامة.",
+                "currency-2": "درهم مغربي",
+                "note-2": "(سعر يبدأ من 100)",
+                "card-title-3": "ويفي وشبكات",
+                "card-desc-3": "إعداد الشبكات، تحسين إشارة الواي فاي، وتوصيل الأجهزة بالإنترنت.",
+                "currency-3": "درهم مغربي",
+                "note-3": "(سعر يبدأ من 200)",
+                "card-title-4": "ستالايت (Astra/Nilesat)",
+                "card-desc-4": "تركيب وتوجيه أطباق الاستقبال، تصليح الإشارات، وإعداد القنوات.",
+                "currency-4": "درهم مغربي",
+                "note-4": "(سعر يبدأ من 150)",
+                "estimation-title": "تقدير سريع للسعر",
+                "estimation-subtitle": "احصل على تقدير تقريبي لتكلفة خدمتك بناءً على الوصف.",
+                "estimate-btn": "احصل على التقدير ✨",
+                "rights": "جميع الحقوق محفوظة",
+                "mgr": "مدير الحساب: @ahmedkasmi"
+            },
+            fr: {
+                tagline: "Services d’installation et de maintenance : Eau • Wi-Fi • Électricité • Satellite",
+                "nav-home": "Accueil",
+                "nav-services": "Services",
+                "nav-pricing": "Tarifs",
+                "nav-contact": "Contact",
+                "lang-btn": "AR",
+                "page-title": "Nos Tarifs",
+                "page-subtitle": "Nous offrons des prix compétitifs et transparents. Voici les estimations initiales pour nos services de base.",
+                "card-title-1": "Plomberie (Eau)",
+                "card-desc-1": "Installation et réparation de toutes sortes de tuyaux, robinets, chauffe-eau et toilettes.",
+                "currency-1": "Dhs marocain",
+                "note-1": "(Prix à partir de 150)",
+                "card-title-2": "Électricité à domicile",
+                "card-desc-2": "Installation et réparation d'éclairage, prises, panneaux de contrôle et problèmes électriques généraux.",
+                "currency-2": "Dhs marocain",
+                "note-2": "(Prix à partir de 100)",
+                "card-title-3": "Wi-Fi et Réseaux",
+                "card-desc-3": "Configuration de réseaux, amélioration du signal Wi-Fi et connexion d'appareils à Internet.",
+                "currency-3": "Dhs marocain",
+                "note-3": "(Prix à partir de 200)",
+                "card-title-4": "Satellite (Astra/Nilesat)",
+                "card-desc-4": "Installation et orientation d'antennes paraboliques, réparation de signaux et configuration de chaînes.",
+                "currency-4": "Dhs marocain",
+                "note-4": "(Prix à partir de 150)",
+                "estimation-title": "Estimation rapide du prix",
+                "estimation-subtitle": "Obtenez une estimation approximative du coût de votre service en fonction de la description.",
+                "estimate-btn": "Obtenir l'estimation ✨",
+                "rights": "Tous droits réservés",
+                "mgr": "Gestion: @ahmedkasmi"
+            }
+        };
+
+        let currentLang = "ar";
+        const langButton = document.getElementById('lang-btn');
+        const elementsToTranslate = document.querySelectorAll('[id]');
+
+        function updateContent(lang) {
+            document.documentElement.lang = lang;
+            document.documentElement.dir = (lang === "ar") ? "rtl" : "ltr";
+            
+            elementsToTranslate.forEach(el => {
+                const id = el.id;
+                if (translations[lang][id] !== undefined) {
+                    el.textContent = translations[lang][id];
+                }
+            });
+            // Handle specific placeholder translations
+            document.getElementById('service-estimate').querySelector('option[disabled]').textContent = (lang === 'ar') ? 'اختر الخدمة' : 'Choisir un service';
+            document.getElementById('description-estimate').placeholder = (lang === 'ar') ? 'وصف الخدمة المطلوبة (مثال: تركيب سخان ماء جديد، تصليح مقبس كهرباء، ...)' : 'Description du service demandé (ex: installation d\'un chauffe-eau, réparation d\'une prise, ...)';
+        }
+
+        langButton.addEventListener('click', () => {
+            currentLang = (currentLang === "ar") ? "fr" : "ar";
+            updateContent(currentLang);
+        });
+
+        // Initial content load
+        document.addEventListener('DOMContentLoaded', () => {
+            updateContent(currentLang);
+        });
+    </script>
+</body>
+</html>
